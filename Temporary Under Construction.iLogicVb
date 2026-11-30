@@ -11,7 +11,7 @@ Class PlaceholderConfig
     Public Shared DialogTitle As String = "Automation Tool - Under Construction"
     Public Shared ToolName As String = "This workflow automation"
     Public Shared ExpectedRelease As String = "Coming soon"
-    Public Shared ContactName As String = " your local Phil :D"
+    Public Shared ContactName As String = "your local Phil :D"
 End Class
 
 Sub Main()
@@ -19,7 +19,7 @@ Sub Main()
         "🚧  UNDER CONSTRUCTION  🚧" & vbCrLf & vbCrLf & _
         PlaceholderConfig.ToolName & " is currently in active development and is not yet ready for production use." & vbCrLf & vbCrLf & _
         "• Status: In Development (" & PlaceholderConfig.ExpectedRelease & ")" & vbCrLf & _
-        "• Questions / Feature Requests: Contact " & PlaceholderConfig.ContactName
+        "• Questions / Feature Requests: Please contact " & PlaceholderConfig.ContactName
 
     System.Windows.Forms.MessageBox.Show( _
         MessageText, _
