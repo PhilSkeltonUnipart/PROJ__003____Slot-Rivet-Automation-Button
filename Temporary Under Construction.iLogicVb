@@ -11,7 +11,7 @@ Class PlaceholderConfig
     Public Shared DialogTitle As String = "Automation Tool - Under Construction"
     Public Shared ToolName As String = "This workflow automation"
     Public Shared ExpectedRelease As String = "Coming soon"
-    Public Shared ContactName As String = "Please contact your local Phil :D"
+    Public Shared ContactName As String = " your local Phil :D"
 End Class
 
 Sub Main()
